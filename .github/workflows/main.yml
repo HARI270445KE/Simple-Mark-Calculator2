@@ -10,4 +10,4 @@ jobs:
       - name: Checkout repository
       uses: actions/workflow@v4
       - name: CI checks
-      runs: echo "Continous Integration Successful";
+      runs: echo "Continous Integration Successful"
